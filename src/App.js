@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import './App.css';
 
-const API_BASE = 'http://192.168.29.127:5000'; // Change if your Flask runs elsewhere
+const API_BASE = 'https://lightbox-derek-ports-jobs.trycloudflare.com'; // Change if your Flask runs elsewhere
 const POLL_INTERVAL = 3000; // 3 seconds
 const STALE_PRICE_SECONDS = 30; // warn if the bot's price hasn't moved for this long
 
